@@ -5,6 +5,13 @@
   </body>
 </html>
 
+
 <footer>
   <p>© 2025 Mi Empresa</p>
 </footer>
+
+<section id="testimonios">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <p>"Excelente servicio, muy recomendable."</p>
+</section>
+
