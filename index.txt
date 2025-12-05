@@ -4,3 +4,8 @@
     <h1>Landing Page Principal</h1>
   </body>
 </html>
+
+<section id="testimonios">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <p>"Excelente servicio, muy recomendable."</p>
+</section>
